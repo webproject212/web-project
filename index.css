@@ -14,7 +14,7 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #F8F5F0;
+    background-color:  #F8F5F0;
     color: #35251F;
     line-height: 1.6;
 }
@@ -25,108 +25,161 @@ a {
 
 
 /* =====================================
-   2. HEADER
+   2. Header and Navigation
 ===================================== */
 
 header {
-    background-color: #35251F;
+    position: relative;
+    z-index: 1000;
+    background-color: #261A15;
     padding: 18px 8%;
 }
 
 nav {
+    height: 60px;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    box-sizing: border-box;
+    position: relative;
 }
 
-.header strong {
-    color: #FFFCF8;
-    font-size: 28px;
-}
-
-.header p {
-    color: #D2B89A;
-    font-size: 10px;
-    letter-spacing: 2px;
+.logo img {
+    width: 180px;
+    height: 125px;
+    margin-bottom: 2px;
+    object-fit: contain;
+    display: block;
 }
 
 nav ul {
+    
     display: flex;
     list-style: none;
     gap: 30px;
+    
+    
 }
 
 nav ul a {
-    color: #FFFCF8;
-    font-size: 14px;
+
+    color: #E2C289;
+    font-size: 16px;
+    font-family: 'Cinzel', serif;
     transition: 0.3s;
 }
 
 nav ul a:hover {
-    color: #D2B89A;
+    text-decoration: underline ;
+
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    z-index: 1001;
+    background-color: #261A15;
+    min-width: 150px;
+    padding: 10px 0;
+}
+
+.dropdown-menu a {
+    font-size: 12px;
+    display: block;
+    padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+}
+
+.dropdown-menu a:hover {
+    text-decoration: none;
+    background-color:#3A2A23 ;
+    color: #E2C289;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
 }
 
 
 /* =====================================
-   3. HOME SECTION
+   3. Home Section
 ===================================== */
 
 .home {
+    background-image: url('./images/Banner.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     background-color: #EAE0D3;
+    position: relative;
+    min-height: 75vh;
+    Z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     padding: 120px 10%;
     text-align: center;
 }
 
-.home h1 {
-    color: #35251F;
-    font-size: 55px;
-    max-width: 700px;
-    margin: auto;
-    line-height: 1.2;
-}
-
-.home p {
-    color: #756256;
-    font-size: 17px;
-    max-width: 650px;
-    margin: 25px auto 35px;
-}
 
 .home a {
     display: inline-block;
-    background-color: #79563F;
+    background-color: #35251F;
+    font-family: 'Cinzel', serif;
     color: white;
     padding: 13px 28px;
     margin: 8px;
-    border-radius: 5px;
+    
+    transform: translateY(150%);
+    border: 2px solid  #E2C289;
+    
+    border-radius: 10px;
     transition: 0.3s;
 }
 
 .home a:hover {
-    background-color: #35251F;
-    transform: translateY(-3px);
+    color: #E2C289;
+    background-color: #3D2418;
 }
 
 
-/* =====================================
-   4. FEATURES SECTION
+/* ========================================
+   4. FEATURES Section
 ===================================== */
+section{height: 400px;
+background-color:#351e17 ;
 
+}
+h1 {
+    color: #E2C289;
+    font-family: 'Cinzel', serif;
+    padding: 37px 0;
+    font-size: 32px;
+    border-color: #351e17;
+    text-align: center;
+}
 .features {
+    
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 25px;
-    padding: 75px 8%;
+    padding: 30px 8%;
 }
 
+
 .feature {
-    background-color: #FFFCF8;
+    background-color: #EAE0D3;
     width: 22%;
     min-width: 200px;
     padding: 30px 20px;
     text-align: center;
-    border: 1px solid #E8DDD0;
+    border: 3px solid #E2C289;
     border-radius: 8px;
     transition: 0.3s;
 }
@@ -138,33 +191,41 @@ nav ul a:hover {
 
 .feature h3 {
     color: #79563F;
-    font-size: 19px;
+    font-size: 20px;
+    font-family:'Cinzel', serif;
     margin-bottom: 12px;
 }
 
 .feature p {
     color: #827469;
     font-size: 14px;
+    font-family: 'Cinzel', serif;
+    font-weight: bold;
+    font-style: italic;
 }
 
 
 /* =====================================
-   5. CATEGORY SECTION
+   5. CATEGORY section
 ===================================== */
 
 .category {
+    margin-top: 80px;
     background-color: #F8F5F0;
     padding: 75px 8%;
     text-align: center;
 }
 
 .category h2 {
-    font-size: 32px;
+    color: #35251F;
+    font-family: 'Cinzel', serif;
+    font-size: 35px;
     margin-bottom: 10px;
 }
 
 .category>p {
-    color: #827469;
+    color: #35251F;
+    font-family: 'Cinzel', serif;
     margin-bottom: 35px;
 }
 
@@ -179,7 +240,7 @@ nav ul a:hover {
     margin: 10px;
     padding: 35px 15px;
     background-color: #FFFCF8;
-    border: 1px solid #E8DDD0;
+    border: 2px solid #493329;
     border-radius: 8px;
     transition: 0.3s;
 }
@@ -212,8 +273,8 @@ nav ul a:hover {
 }
 
 
-/* =====================================
-   6. POPULAR READS
+/* ===============================================
+   6. Popular READS
 ===================================== */
 
 .popular {
@@ -223,11 +284,14 @@ nav ul a:hover {
 }
 
 .popular h2 {
-    font-size: 32px;
+    font-family: 'Cinzel', serif;
+    font-size: 35px;
     margin-bottom: 10px;
 }
 
 .popular>p {
+    font-family: 'Cinzel', serif;
+
     color: #827469;
     margin-bottom: 35px;
 }
@@ -240,7 +304,7 @@ nav ul a:hover {
     margin: 10px;
     padding: 20px;
     background-color: #FFFCF8;
-    border: 1px solid #E8DDD0;
+    border: 1.5px solid #493329;
     border-radius: 8px;
     transition: 0.3s;
 }
@@ -282,8 +346,8 @@ nav ul a:hover {
 }
 
 
-/* =====================================
-   7. BOOK CLUB
+/* ===============================================
+   7. Book CLUB
 ===================================== */
 
 .club {
@@ -294,16 +358,20 @@ nav ul a:hover {
 }
 
 .club h2 {
+    font-family: 'Cinzel', serif;
     font-size: 34px;
     margin-bottom: 15px;
 }
 
 .club p {
+    font-family: 'Cinzel', serif;
+    font-style: italic;
     color: #E0CDB9;
     margin-bottom: 30px;
 }
 
 .club a {
+    font-family: 'Cinzel', serif;
     display: inline-block;
     background-color: #D2B89A;
     color: #35251F;
@@ -320,12 +388,11 @@ nav ul a:hover {
 
 
 /* =====================================
-   8. FOOTER
+   8. Footer
 ===================================== */
 
 footer {
     background-color: #261A15;
-    color: #FFFCF8;
     padding: 55px 8% 15px;
 }
 
@@ -341,28 +408,31 @@ footer {
     width: 30%;
 }
 
-.footer h2,
+/* .footer h2, */
 .footer h3 {
-    color: #D2B89A;
+    color: #E2C289;
     margin-bottom: 18px;
 }
 
 .footer p {
-    color: #C7B9AE;
-    font-size: 14px;
+    color: #E2C289;
+    text-align: center;
+    font-size: 12px;
+    font-family: 'Cinzel', serif;
+    font-style: italic;
 }
 
 .footer a {
     display: block;
-    color: #C7B9AE;
+    color:#EAE0D3;
     margin-bottom: 10px;
     font-size: 14px;
     transition: 0.3s;
 }
 
 .footer a:hover {
-    color: white;
-    padding-left: 5px;
+    color: #E2C289;
+   
 }
 
 .footer-bottom {
@@ -376,7 +446,7 @@ footer {
 
 
 /* =====================================
-   9. RESPONSIVE DESIGN
+   9. Responsive Design
 ===================================== */
 
 @media (max-width: 768px) {
@@ -432,9 +502,7 @@ footer {
 
 @media (max-width: 480px) {
 
-    .home h1 {
-        font-size: 32px;
-    }
+    
 
     .feature,
     .novel,
