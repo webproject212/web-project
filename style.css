@@ -1,69 +1,108 @@
 body {
-    font-family: Arial,sans-serif;
-    background-color:#f3f6ef;
-    margin:0;
-    padding:20px;
-}
-
-header {
-    text-align:center;
-    background-color:#dce9d5;
-    color: #244b35;
-    padding:25px;
-}
-
-header h1{
+    font-family : Arial, sans-serif;
+    background-color: #F8F5F0;
+    color : #35251F;
     margin: 0;
-    text-transform: capitalize;
-}
-
-main{
-    width: 80%;
-    margin:auto;
-}
-
-.Book {
-    display:flex;
-    background-color:#ffffff;
     padding: 20px;
-    margin: 20px 0;
-    border-radius:12px;
-    gap: 20px;
-    border: 1px solid #dce7d8;
+    line-height: 1.6;
 }
 
-.Book img{
+header{
+    text-align: center;
+    background-color: #261A15;
+    color : #E2C289;
+    padding: 25px;
+}
+header h1 {
+    margin: 0 ;
+    text-transform : capitalize;
+}
+
+main {
+    width: 80%;
+    max-width: 1100px ;
+    margin: auto;
+}
+
+.Book  {
+    display: flex ;
+    align-items: center;
+    background-color: #FFFCF8 ;
+    padding: 20px;
+    margin: 25px 0 ;
+border-radius: 10px;
+    gap: 25px;
+
+    border:2px solid #493329;
+    
+}
+
+  .Book:hover {
+    background-color: #EFE5D9;
+    
+    box-shadow: 0 8px 18px rgba(53, 37, 31, 0.15);
+}
+
+.Book img {
     width: 150px;
     height: 200px;
-    border-radius:5px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #D2B89A;
+}
+
+  .details {
+    flex: 1;
 }
 
 .details h2 {
-    color: #315c40;
+    color: #35251F;
+    margin-top: 0;
+    margin-bottom: 10px;
 }
 
-.details p {
-    color:#555f55;
+  .details p {
+    color: #827469;
     margin: 8px 0;
 }
 
-.description{
-    color: #788578;
+.description {
+    color: #79563F;
+    margin-bottom: 15px;
 }
 
 .details a {
-    display:inline-block;
-    background-color: #527b5b;
-    color:white;
+    display: inline-block;
+    background-color: #79563F;
+    color: #FFFCF8;
     text-decoration: none;
-    padding:10px 20px;
-    border-radius: 6px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: 0.3s;
 }
 
-.details a:hover {
-    background-color: #315c40;
+ .details a:hover {
+    background-color: #35251F;
+    color: #E2C289;
 }
 
 hr {
-    border: 1px solid #dce7d8;
+    border: 1px solid #D2B89A;
+    margin: 25px 0;
+}
+@media (max-width: 600px) {
+    main {
+        width: 100%;
+    }
+
+      .Book {
+        flex-direction: column;
+        text-align: center;
+    }
+
+     .Book img {
+        width: 150px;
+        height: 200px;
+    }
 }
